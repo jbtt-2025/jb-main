@@ -56,9 +56,9 @@ const SponsorComponent = {
   computed: {
     currentQRCode() {
       if (!this.selectedAmount || this.selectedAmount === 'custom') {
-        return `/images/${this.selectedPaymentType}/zdy.png`
+        return `/images/404/${this.selectedPaymentType}/zdy.png`
       }
-      return `/images/${this.selectedPaymentType}/${this.selectedAmount}.png`
+      return `/images/404/${this.selectedPaymentType}/${this.selectedAmount}.png`
     },
     paymentTypeText() {
       return this.selectedPaymentType === 'wx' ? '微信支付' : '支付宝支付'
@@ -196,4 +196,5 @@ const SponsorComponent = {
       </transition>
     </div>
   `
+
 }
