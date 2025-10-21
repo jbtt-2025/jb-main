@@ -2,7 +2,7 @@ spring:
   application:
     name: QiuMo-Jetbrains-Help
 server:
-  port: 10768
+  port: ${PORT:10768}
   # 插件信息获取配置
   plugins:
     # 是否启用定时刷新任务（true/false）
@@ -13,3 +13,4 @@ server:
     thread-count: 20
     # 请求超时时间（毫秒）
     timeout: 30000
+
