@@ -185,7 +185,7 @@ const Utils = {
   // 路由管理
   getCurrentPage() {
     const hash = window.location.hash.slice(1) // 移除 # 号
-    const validPages = ['home', 'products', 'plugins', 'jrebel', 'sponsor']
+    const validPages = ['home', 'products', 'plugins', 'jrebel']
     return validPages.includes(hash) ? hash : 'home'
   },
 

@@ -1,0 +1,23 @@
+# Maven build
+/target/
+
+# IDE files
+/.idea/
+*.iml
+.project
+.classpath
+.settings/
+/.vscode/
+/out/
+/build/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node/npm (if present for static assets)
+/node_modules/

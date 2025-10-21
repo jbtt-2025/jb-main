@@ -28,8 +28,7 @@ const App = {
         { id: 'home', name: '首页', icon: 'fas fa-home' },
         { id: 'products', name: '产品', icon: 'fas fa-cube' },
         { id: 'plugins', name: '插件', icon: 'fas fa-puzzle-piece' },
-        { id: 'jrebel', name: 'JRebel', icon: 'fas fa-fire' },
-        { id: 'sponsor', name: '赞助', icon: 'fas fa-heart' }
+        { id: 'jrebel', name: 'JRebel', icon: 'fas fa-fire' }
       ],
       showBackToTop: false
     }
@@ -260,5 +259,4 @@ const App = {
 
 // 启动应用
 const app = createApp(App)
-app.component('SponsorComponent', SponsorComponent)
 app.mount('#app')
