@@ -7,7 +7,7 @@
     <!-- 项目基本信息 -->
     <groupId>com.qiumo</groupId>
     <artifactId>QiuMo-Jetbrains-Help</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>1.0.3</version>
     <packaging>jar</packaging>
     <name>QiuMo-Jetbrains-Help</name>
     <description>QiuMo Jetbrains Help Application</description>
